@@ -1,0 +1,11 @@
+{
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": true,
+    "cmake.generator": "Unix Makefiles",
+    "cmake.buildTask": true,
+    "files.associations": {
+        "*.hpp": "cpp",
+        "*.h": "cpp",
+        "iostream": "cpp"
+    }
+}
